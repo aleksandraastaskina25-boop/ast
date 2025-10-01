@@ -2,7 +2,7 @@
 using pr1.Models;
 using pr1.Managers;
 
-namespace TodoListApp
+namespace pr1
 {
     class Program
     {
