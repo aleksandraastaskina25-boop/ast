@@ -10,6 +10,8 @@ namespace pr1.Managers
     internal class pr1Manager
     {
         private List<TodoItem> _pr1 = new List<TodoItem>();
+     
+        private int _nextId = 4; 
 
         public pr1Manager()
         {
@@ -37,9 +39,31 @@ namespace pr1.Managers
                 }
             }
             Console.WriteLine("----------------------");
+
+
+
         }
+        public void AddTask(string description)
+        {
+            if (!string.IsNullOrWhiteSpace(description))
+            {
+                _pr1.Add(new TodoItem(_nextId++, description));
+                Console.WriteLine("Task added successfully!");
+            }
+            else
+            {
+                Console.WriteLine("Task description cannot be empty.");
+            }
+
+
+
+
+
+
+        }
+
+
     }
 }
-
         
 

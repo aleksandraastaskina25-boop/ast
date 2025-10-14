@@ -23,5 +23,6 @@ namespace pr1.Models
             return IsCompleted ? "[x]" : "[ ]";
         }
 
+
     }
 }
